@@ -27,6 +27,7 @@ I’m always open to discussing new ventures, technical architecture, or startup
 
 *   **LinkedIn:** [Professional Profile & Network](https://www.linkedin.com/in/jonanata/) — *Let’s connect and share insights.*
 *   **Blog:** [Behind the Build](https://blog.jonanata.com/) — *Deep-dive case studies, technical strategy, and engineering leadership beyond the source code.*
+*   **AWS Builder Center:** [AWS Builder Center](https://builder.aws.com/community/@jonanata) — Hands-on Bedrock, AgentCore, and cloud architecture notes from the AWS community.  
 *   **Consultation:** [Book A Meeting](https://calendly.com/jonathan78wong) — *Schedule a 1:1 to discuss your project or technical strategy.*
 
 ---  
