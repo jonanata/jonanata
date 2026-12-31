@@ -1,37 +1,37 @@
-# 👋 Hello, I'm Jonathan Wong
+# Hello, I'm Jonathan Wong
 **Founder@JonaNata | Startups & MNC | Technical Lead | Cloud Architect | AI/ML Lead | Full-stack Engineert**
 
 I’m Jonathan Wong — founder, consultant, and builder at the intersection of AI, cloud architecture, and practical business transformation. For more than two decades, I’ve led teams across Hong Kong and Canada, helping organizations turn complex technical challenges into clear, scalable solutions.  
 
 ---
 
-### 🚀 Core Expertise & Leadership
+### Core Expertise & Leadership
 
-*   **🏆 20+ Years Technical Leadership:** Veteran Project Manager and Full-Stack Architect. Proven track record leading diverse teams ranging from lean 20-person startup squads to 200+ member MNC IT departments.
-*   **🦄 Startup Builder (Pre-Seed to Series B):** Expert at building products and engineering teams from the ground up. Instrumental in fundraising and scaling ventures like **Notey** and **Boxful**. 
-*   **💼 Venture Strategy:** Collaborated with venture builders (e.g., Flatiron) to drive growth. Skilled in Lean Canvas methodology, problem interviewing, and data-driven business decision-making.
-*   **🤖 AI & ML Engineering:** Developing Gen-AI RAG applications and end-to-end MLOps pipelines to scale modern AI product offerings.
-*   **🏦 FinTech & Analytics:** Deep experience in credit scoring frameworks (Folio Score) and predictive portfolio risk modeling.
-*   **🌐 IoT Orchestration:** Architecting multi-protocol bridges (Zigbee/BLE) for industrial and smart-home automation.
-*   **📊 IT Governance:** Managing cross-departmental operations, enforcing IT security policies, and optimizing multi-million dollar IT budgets.
-*   **🗣️ Trilingual:** Fluent in **English**, **Cantonese**, and **Mandarin**.
+*   **20+ Years Technical Leadership:** Veteran Project Manager and Full-Stack Architect. Proven track record leading diverse teams ranging from lean 20-person startup squads to 200+ member MNC IT departments.
+*   ** Startup Builder (Pre-Seed to Series B):** Expert at building products and engineering teams from the ground up. Instrumental in fundraising and scaling ventures like **Notey** and **Boxful**. 
+*   ** Venture Strategy:** Collaborated with venture builders (e.g., Flatiron) to drive growth. Skilled in Lean Canvas methodology, problem interviewing, and data-driven business decision-making.
+*   ** AI & ML Engineering:** Developing Gen-AI RAG applications and end-to-end MLOps pipelines to scale modern AI product offerings.
+*   ** FinTech & Analytics:** Deep experience in credit scoring frameworks (Folio Score) and predictive portfolio risk modeling.
+*   ** IoT Orchestration:** Architecting multi-protocol bridges (Zigbee/BLE) for industrial and smart-home automation.
+*   ** IT Governance:** Managing cross-departmental operations, enforcing IT security policies, and optimizing multi-million dollar IT budgets.
+*   ** Trilingual:** Fluent in **English**, **Cantonese**, and **Mandarin**.
 
 ### 🛡️ Verified Certifications  
 *   **Credly:** [Verified Badges](https://credly.com/users/yat-sing-wong)  
 
 ---
 
-### 🤝 Let's Build Something Together
+### Let's Build Something Together
 
 I’m always open to discussing new ventures, technical architecture, or startup scaling. Whether you're looking for a consultant or a potential co-founder, let's connect:
 
-*   **💼 LinkedIn:** [Professional Profile & Network](https://www.linkedin.com/in/jonanata/) — *Let’s connect and share insights.*
-*   **✍️ Blog:** [Behind the Build](https://blog.jonanata.com/) — *Deep-dive case studies, technical strategy, and engineering leadership beyond the source code.*
-*   **📅 Consultation:** [Book A Meeting](https://calendly.com/jonathan78wong) — *Schedule a 1:1 to discuss your project or technical strategy.*
+*   ** LinkedIn:** [Professional Profile & Network](https://www.linkedin.com/in/jonanata/) — *Let’s connect and share insights.*
+*   ** Blog:** [Behind the Build](https://blog.jonanata.com/) — *Deep-dive case studies, technical strategy, and engineering leadership beyond the source code.*
+*   ** Consultation:** [Book A Meeting](https://calendly.com/jonathan78wong) — *Schedule a 1:1 to discuss your project or technical strategy.*
 
 ---  
 
-### 🌟 Featured Portfolio
+### Featured Portfolio
 
 
 | Project | Domain | Tech Stack |
@@ -67,6 +67,6 @@ I’m always open to discussing new ventures, technical architecture, or startup
 *   **Dev.io:** [jonathan78wong](https://dev.to/jonathan78wong)
 *   **Medium:** [jonathan78wong](https://medium.com/@jonathan78wong)  
 *   **Email:** [jonathan78wong@gmail.com](mailto:jonathan78wong@gmail.com)
-*   **Status:** 🌍 Remote OK | 🤝 Open to Co-founder opportunities
+*   **Status:** Remote OK | Open to all opportunities
 
 
