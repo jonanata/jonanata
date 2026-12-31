@@ -8,13 +8,13 @@ I’m Jonathan Wong — founder, consultant, and builder at the intersection of 
 ### Core Expertise & Leadership
 
 *   **20+ Years Technical Leadership:** Veteran Project Manager and Full-Stack Architect. Proven track record leading diverse teams ranging from lean 20-person startup squads to 200+ member MNC IT departments.
-*   ** Startup Builder (Pre-Seed to Series B):** Expert at building products and engineering teams from the ground up. Instrumental in fundraising and scaling ventures like **Notey** and **Boxful**. 
-*   ** Venture Strategy:** Collaborated with venture builders (e.g., Flatiron) to drive growth. Skilled in Lean Canvas methodology, problem interviewing, and data-driven business decision-making.
-*   ** AI & ML Engineering:** Developing Gen-AI RAG applications and end-to-end MLOps pipelines to scale modern AI product offerings.
-*   ** FinTech & Analytics:** Deep experience in credit scoring frameworks (Folio Score) and predictive portfolio risk modeling.
-*   ** IoT Orchestration:** Architecting multi-protocol bridges (Zigbee/BLE) for industrial and smart-home automation.
-*   ** IT Governance:** Managing cross-departmental operations, enforcing IT security policies, and optimizing multi-million dollar IT budgets.
-*   ** Trilingual:** Fluent in **English**, **Cantonese**, and **Mandarin**.
+*   **Startup Builder (Pre-Seed to Series B):** Expert at building products and engineering teams from the ground up. Instrumental in fundraising and scaling ventures like **Notey** and **Boxful**. 
+*   **Venture Strategy:** Collaborated with venture builders (e.g., Flatiron) to drive growth. Skilled in Lean Canvas methodology, problem interviewing, and data-driven business decision-making.
+*   **AI & ML Engineering:** Developing Gen-AI RAG applications and end-to-end MLOps pipelines to scale modern AI product offerings.
+*   **FinTech & Analytics:** Deep experience in credit scoring frameworks (Folio Score) and predictive portfolio risk modeling.
+*   **IoT Orchestration:** Architecting multi-protocol bridges (Zigbee/BLE) for industrial and smart-home automation.
+*   **IT Governance:** Managing cross-departmental operations, enforcing IT security policies, and optimizing multi-million dollar IT budgets.
+*   **Trilingual:** Fluent in **English**, **Cantonese**, and **Mandarin**.
 
 ### 🛡️ Verified Certifications  
 *   **Credly:** [Verified Badges](https://credly.com/users/yat-sing-wong)  
