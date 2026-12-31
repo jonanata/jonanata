@@ -1,5 +1,5 @@
 # Hello, I'm Jonathan Wong
-**Founder @ JonaNata | Cloud & Agentic AI Architect | AWS Certified Generative AI Developer – Professional & AI Business Strategist | Google Cloud Certified Generative AI Leader | Zero Trust & Full-Stack Engineering**
+**Founder@JonaNata | Cloud & Agentic AI Architect | AWS Certified Generative AI Developer – Professional & AI Business Strategist | Google Cloud Certified Generative AI Leader | Zero Trust & Full-Stack Engineering**
 
 I’m Jonathan Wong — founder, consultant, and builder at the intersection of AI, cloud architecture, and practical business transformation. For more than two decades, I’ve led teams across Hong Kong and Canada, helping organizations turn complex technical challenges into clear, scalable solutions.  
 
