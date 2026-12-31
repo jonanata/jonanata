@@ -16,7 +16,7 @@ I’m Jonathan Wong — founder, consultant, and builder at the intersection of 
 *   **IT Governance:** Managing cross-departmental operations, enforcing IT security policies, and optimizing multi-million dollar IT budgets.
 *   **Trilingual:** Fluent in **English**, **Cantonese**, and **Mandarin**.
 
-### 🛡️ Verified Certifications  
+### Verified Certifications  
 *   **Credly:** [Verified Badges](https://credly.com/users/yat-sing-wong)  
 
 ---
@@ -25,9 +25,9 @@ I’m Jonathan Wong — founder, consultant, and builder at the intersection of 
 
 I’m always open to discussing new ventures, technical architecture, or startup scaling. Whether you're looking for a consultant or a potential co-founder, let's connect:
 
-*   ** LinkedIn:** [Professional Profile & Network](https://www.linkedin.com/in/jonanata/) — *Let’s connect and share insights.*
-*   ** Blog:** [Behind the Build](https://blog.jonanata.com/) — *Deep-dive case studies, technical strategy, and engineering leadership beyond the source code.*
-*   ** Consultation:** [Book A Meeting](https://calendly.com/jonathan78wong) — *Schedule a 1:1 to discuss your project or technical strategy.*
+*   **LinkedIn:** [Professional Profile & Network](https://www.linkedin.com/in/jonanata/) — *Let’s connect and share insights.*
+*   **Blog:** [Behind the Build](https://blog.jonanata.com/) — *Deep-dive case studies, technical strategy, and engineering leadership beyond the source code.*
+*   **Consultation:** [Book A Meeting](https://calendly.com/jonathan78wong) — *Schedule a 1:1 to discuss your project or technical strategy.*
 
 ---  
 
@@ -47,7 +47,7 @@ I’m always open to discussing new ventures, technical architecture, or startup
 
 ---
 
-### 🛠️ Languages & Tools
+### Languages & Tools
 
 [![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)](https://go.dev/)
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
@@ -58,7 +58,7 @@ I’m always open to discussing new ventures, technical architecture, or startup
 
 ---
 
-### 📫 Let's Connect
+### Let's Connect
 
 *   **Consulting:** [JonaNata Limited](https://jonanata.com/)
 *   **Iot:** [Smart Home](https://intelofcare.com/)  
